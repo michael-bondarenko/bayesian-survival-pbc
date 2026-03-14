@@ -47,3 +47,17 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# R project files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Large output files (optional — remove if you want to share figures)
+# output/*.rds
+# figures/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
