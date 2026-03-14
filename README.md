@@ -28,5 +28,8 @@ This project applies **Bayesian survival analysis** to the Mayo Clinic's Primary
 | `albumin` | Serum albumin (g/dl) | Numeric |
 | `copper` | Urine copper (ug/day) | Numeric |
 | `stage` | Histologic stage of disease (1–4) | Ordinal |
-| `edema` | Edema status (0, 0.5, 1) | Ordinal |
-| `ascites` | Presence of ascites (0/1) | Binary |
+| `edema` | Edema status (0: No Edema and no diuretic therapy for edema, 
+0.5: Edema present for which no diuretic therapy was given, 
+or edema resolved with diuretic therapy, 1 = Edema despite diuretic therapy) | Ordinal |
+| `ascites` | Presence of ascites (0,1) | Binary |
+| `protime` | Prothrombin time |
